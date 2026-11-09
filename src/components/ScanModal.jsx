@@ -5,8 +5,8 @@ import { api } from '../services/api.js';
 import { fileToResizedJpeg, blobToBase64 } from '../utils/image.js';
 import { cameraErrorMessage, decodeBarcodeFromBlob, startCameraScan } from '../utils/barcode.js';
 import { readDatesFromImage } from '../utils/ocr.js';
-import { lookupBarcode } from '../utils/barcodelookup.js';
 
+import { lookupBarcode } from '../utils/barcodeLookup.js';
 function detectBarcodeCategory(name = '', brand = '', apiCategory = '') {
   const text = `${name} ${brand}`.toLowerCase();
   const api = String(apiCategory || '').trim().toLowerCase();
