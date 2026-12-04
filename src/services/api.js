@@ -1,7 +1,6 @@
 // HTTP client for the backend. In development Vite proxies /api to the configured API port.
 // For a deployed build set VITE_API_URL (e.g. https://my-api.example.com/api).
-
-const BASE = (import.meta.env && import.meta.env.VITE_API_URL) || '/api';
+const BASE = 'https://smart-expiry-alert-system.onrender.com/api';
 const TOKEN_KEY = 'smart-expiry-token';
 
 export class ApiError extends Error {
