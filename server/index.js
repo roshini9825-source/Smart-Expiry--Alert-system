@@ -17,6 +17,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 // Load KEY=VALUE pairs from ../.env (if present) without overriding real environment variables.
